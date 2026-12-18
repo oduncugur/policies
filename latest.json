@@ -1,6 +1,6 @@
 {
-    "versionCode":  3111,
-    "versionName":  "1.0.111",
-    "apkUrl":  "https://raw.githubusercontent.com/oduncugur/policies/frp-surumler/frp-masa-1.0.111.apk",
-    "changelog":  "İnternetten güncelleme denetimi eklendi. Test düzeltmeleri."
+    "versionCode":  3112,
+    "versionName":  "1.0.112",
+    "apkUrl":  "https://raw.githubusercontent.com/oduncugur/policies/frp-surumler/frp-masa-1.0.112.apk",
+    "changelog":  "Hırsız güçlendirildi, pusu saldırısı, test düzeltmeleri."
 }
