@@ -1,6 +1,6 @@
 {
-    "versionCode":  3113,
-    "versionName":  "1.0.113",
-    "apkUrl":  "https://raw.githubusercontent.com/oduncugur/policies/frp-surumler/frp-masa-1.0.113.apk",
-    "changelog":  "Sparring çökmesi ve açılmayan kayıt düzeltildi, eski kayıtlar otomatik onarılıyor."
+    "versionCode":  3114,
+    "versionName":  "1.0.114",
+    "apkUrl":  "https://raw.githubusercontent.com/oduncugur/policies/frp-surumler/frp-masa-1.0.114.apk",
+    "changelog":  "Kota dolunca bekleme ve yedek modeller, Ayarlar\u0027da model seçimi ve kullanım sayacı, daha az token, güç kademeleri ve yetenekler"
 }
