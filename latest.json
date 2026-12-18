@@ -1,6 +1,6 @@
 {
-    "versionCode":  3112,
-    "versionName":  "1.0.112",
-    "apkUrl":  "https://raw.githubusercontent.com/oduncugur/policies/frp-surumler/frp-masa-1.0.112.apk",
-    "changelog":  "Hırsız güçlendirildi, pusu saldırısı, test düzeltmeleri."
+    "versionCode":  3113,
+    "versionName":  "1.0.113",
+    "apkUrl":  "https://raw.githubusercontent.com/oduncugur/policies/frp-surumler/frp-masa-1.0.113.apk",
+    "changelog":  "Sparring çökmesi ve açılmayan kayıt düzeltildi, eski kayıtlar otomatik onarılıyor."
 }
