@@ -1,6 +1,6 @@
 {
-    "versionCode":  3115,
-    "versionName":  "1.0.115",
-    "apkUrl":  "https://raw.githubusercontent.com/oduncugur/policies/frp-surumler/frp-masa-1.0.115.apk",
-    "changelog":  "Savaşta NPC müttefik: NPC\u0027ler senin safında savaşabiliyor, sıralarını oyun oynatıyor."
+    "versionCode":  3116,
+    "versionName":  "1.0.116",
+    "apkUrl":  "https://raw.githubusercontent.com/oduncugur/policies/frp-surumler/frp-masa-1.0.116.apk",
+    "changelog":  "Hamle sınırı 300\u0027den 2000 harfe çıktı, yazı kutusu 8 satıra kadar büyüyor."
 }
