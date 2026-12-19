@@ -1,6 +1,6 @@
 {
-    "versionCode":  3114,
-    "versionName":  "1.0.114",
-    "apkUrl":  "https://raw.githubusercontent.com/oduncugur/policies/frp-surumler/frp-masa-1.0.114.apk",
-    "changelog":  "Kota dolunca bekleme ve yedek modeller, Ayarlar\u0027da model seçimi ve kullanım sayacı, daha az token, güç kademeleri ve yetenekler"
+    "versionCode":  3115,
+    "versionName":  "1.0.115",
+    "apkUrl":  "https://raw.githubusercontent.com/oduncugur/policies/frp-surumler/frp-masa-1.0.115.apk",
+    "changelog":  "Savaşta NPC müttefik: NPC\u0027ler senin safında savaşabiliyor, sıralarını oyun oynatıyor."
 }
