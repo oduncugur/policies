@@ -1,6 +1,6 @@
 {
-    "versionCode":  3136,
-    "versionName":  "1.0.136",
-    "apkUrl":  "https://raw.githubusercontent.com/oduncugur/policies/frp-surumler/frp-masa-1.0.136.apk",
-    "changelog":  "Arenada ve düelloda gerçek savaş açılır. Anlatılan ödül cüzdana işlenir. Sonradan büyü ve kalıcı güç, bedel ve yükseliş, hibrit unvanlar. Sahneyi GM açar. Büyü kökenleri, hocalar, köken hikâyeleri. Bütün evrenler listede. Arayüz ve sesli okuma düzeltmeleri."
+    "versionCode":  3137,
+    "versionName":  "1.0.137",
+    "apkUrl":  "https://raw.githubusercontent.com/oduncugur/policies/frp-surumler/frp-masa-1.0.137.apk",
+    "changelog":  "Önerilen bütün evrenlerin bağlantıları tamamlandı: ana sayfa, karakterler, yerler, gruplar ve güç sistemi. İçe aktarma artık wiki menüsünü değil makaleyi okur; daha çok yerleşim ve karakter çıkar."
 }
