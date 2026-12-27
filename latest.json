@@ -1,6 +1,6 @@
 {
-    "versionCode":  3137,
-    "versionName":  "1.0.137",
-    "apkUrl":  "https://raw.githubusercontent.com/oduncugur/policies/frp-surumler/frp-masa-1.0.137.apk",
-    "changelog":  "Önerilen bütün evrenlerin bağlantıları tamamlandı: ana sayfa, karakterler, yerler, gruplar ve güç sistemi. İçe aktarma artık wiki menüsünü değil makaleyi okur; daha çok yerleşim ve karakter çıkar."
+    "versionCode":  3138,
+    "versionName":  "1.0.138",
+    "apkUrl":  "https://raw.githubusercontent.com/oduncugur/policies/frp-surumler/frp-masa-1.0.138.apk",
+    "changelog":  "Canlı içerik: evrenler, sınıflar, eşyalar, görevler, önerilen içe aktarmalar ve GM talimatları artık uygulama güncellemesi beklemeden gelir. İnternet yoksa son indirilen içerikle devam eder."
 }
