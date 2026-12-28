@@ -1,6 +1,6 @@
 {
-    "versionCode":  3138,
-    "versionName":  "1.0.138",
-    "apkUrl":  "https://raw.githubusercontent.com/oduncugur/policies/frp-surumler/frp-masa-1.0.138.apk",
-    "changelog":  "Canlı içerik: evrenler, sınıflar, eşyalar, görevler, önerilen içe aktarmalar ve GM talimatları artık uygulama güncellemesi beklemeden gelir. İnternet yoksa son indirilen içerikle devam eder."
+ "versionCode": 3139,
+ "versionName": "1.0.139",
+ "apkUrl": "https://raw.githubusercontent.com/oduncugur/policies/frp-surumler/frp-masa-1.0.139.apk",
+ "changelog": "Seviye atlamak kolaylaştı: 20. seviye için gereken XP yarıdan aza indi. 20'den sonra efsanevi seviye var; tavan türlerine bağlı (insan 20+1, ikinci bir varlıkla birleşen 40+2). GM büyük bir olaydan ya da istediğiniz zaman atlamasından sonra bütün gruba seviye verebilir. Evrenler ekranında yeni düğme: Tüm evrenleri güncelle; yedek alır, geri alınabilir."
 }
